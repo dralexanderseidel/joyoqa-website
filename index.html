@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="joyoqa – Development Studio für feel-good Apps. Simple. Human. Purposeful.">
+  <title>joyoqa – Development Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#" class="logo" aria-label="joyoqa">
+        <svg class="logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path class="logo-arc" d="M 41.9 25.9 A 18 18 0 1 1 29.6 6.9" stroke-width="3" stroke-linecap="round"/>
+          <circle class="logo-dot" cx="39.6" cy="15" r="4"/>
+        </svg>
+        <span class="logo-text">joyoqa</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about" data-i18n="nav.about">Über uns</a></li>
+          <li><a href="#apps" data-i18n="nav.apps">Apps</a></li>
+          <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophie</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Sprache wählen">
+          <button type="button" class="lang-btn active" data-lang="de" aria-pressed="true">DE</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-brand">
+          <svg class="hero-logo-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path class="logo-arc" d="M 69.9 43.1 A 30 30 0 1 1 49.3 11.5" stroke-width="5" stroke-linecap="round"/>
+            <circle class="logo-dot" cx="66" cy="25" r="6.5"/>
+          </svg>
+          <h1 class="hero-title hero-title--wordmark">
+            <img class="hero-wordmark" src="assets/logo-wordmark.png" alt="joyoqa" width="420" height="80">
+          </h1>
+          <p class="hero-subtitle">
+            <span class="hero-subtitle-line" aria-hidden="true"></span>
+            <span data-i18n="hero.subtitle">Development Studio</span>
+            <span class="hero-subtitle-line" aria-hidden="true"></span>
+          </p>
+        </div>
+        <p class="hero-tagline" data-i18n="hero.tagline">simple. human. purposeful.</p>
+        <p class="hero-claim" data-i18n="hero.claim">Software with care — feel-good Apps für alle.</p>
+        <a href="#apps" class="btn btn-primary" data-i18n="hero.cta">Unsere Apps entdecken</a>
+      </div>
+      <div class="section-wave section-wave--cream-dark" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,90 1440,60 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="about.label">Über uns</span>
+          <h2 data-i18n="about.title">Ein Studio für Apps, die gut tun</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead" data-i18n="about.lead">
+            joyoqa ist unser übergeordnetes Development Studio — die Heimat für Apps, die Menschen im Alltag unterstützen, ohne zu überfordern.
+          </p>
+          <p data-i18n="about.text">
+            Wir entwickeln digitale Begleiter mit Herz: warm im Design, einfach in der Nutzung und für alle gedacht. Jede App bekommt ihre eigene Persönlichkeit und Farbe — verbunden durch unsere gemeinsame Philosophie.
+          </p>
+        </div>
+      </div>
+      <div class="section-wave section-wave--cream" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,70 C480,30 960,100 1440,55 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="apps" class="section apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="apps.label">Apps</span>
+          <h2 data-i18n="apps.title">Kleine Apps. Große Wirkung.</h2>
+          <p class="section-desc" data-i18n="apps.desc">Unsere Apps lösen keine großen Probleme. Sie helfen dabei, die kleinen Momente im Alltag bewusster wahrzunehmen – mit Klarheit, Freundlichkeit und einem reduzierten Design.</p>
+        </div>
+        <div class="apps-grid">
+          <article class="app-card" data-app="hold-my-hand">
+            <div class="app-card-accent"></div>
+            <div class="app-card-body">
+              <span class="app-status" data-i18n="apps.coming">In Entwicklung</span>
+              <h3>hold my hand</h3>
+              <p class="app-tagline" data-i18n="apps.hmh.tagline">Verbundenheit sichtbar machen.</p>
+              <p data-i18n="apps.hmh.desc">Ein warmer Begleiter für Momente, in denen Nähe zählt. Gemeinsam entsteht eine digitale Kette, die zeigt: Niemand ist allein.</p>
+            </div>
+          </article>
+          <article class="app-card" data-app="one-good-thing">
+            <div class="app-card-accent"></div>
+            <div class="app-card-body">
+              <span class="app-status" data-i18n="apps.coming">In Entwicklung</span>
+              <h3>one good thing</h3>
+              <p class="app-tagline" data-i18n="apps.ogt.tagline">Ein guter Gedanke am Tag genügt.</p>
+              <p data-i18n="apps.ogt.desc">Halte jeden Tag genau eine gute Sache fest. Ein kleines Ritual, das den Blick auf das Positive lenkt.</p>
+            </div>
+          </article>
+          <article class="app-card app-card--placeholder" data-app="more">
+            <div class="app-card-accent"></div>
+            <div class="app-card-body">
+              <h3 data-i18n="apps.more.title">Weitere Projekte</h3>
+              <p data-i18n="apps.more.lead">Neue Ideen entstehen laufend.</p>
+              <p class="app-more-intro" data-i18n="apps.more.intro">Immer mit derselben Frage:</p>
+              <p class="app-more-question" data-i18n="apps.more.question">Kann diese App das Leben eines Menschen ein kleines bisschen besser machen?</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="section-wave section-wave--charcoal" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,45 C360,95 720,15 1080,50 C1260,70 1380,75 1440,48 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="philosophy" class="section philosophy">
+      <div class="container">
+        <div class="philosophy-inner">
+          <blockquote class="philosophy-quote">
+            <p data-i18n="philosophy.quote">„Software sollte sich anfühlen, wie ein guter Begleiter – ruhig, hilfreich und immer auf deiner Seite."</p>
+          </blockquote>
+          <div class="philosophy-pillars">
+            <div class="pillar">
+              <span class="pillar-word" data-i18n="philosophy.simple">simple</span>
+              <p data-i18n="philosophy.simple.desc">Klar, reduziert, ohne Ballast. Jede Funktion hat einen Grund.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-word" data-i18n="philosophy.human">human</span>
+              <p data-i18n="philosophy.human.desc">Warm, einladend, respektvoll. Technologie im Dienst des Menschen.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-word" data-i18n="philosophy.purposeful">purposeful</span>
+              <p data-i18n="philosophy.purposeful.desc">Mit Absicht gebaut — für echte Bedürfnisse im echten Leben.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-wave section-wave--cream" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,55 C480,105 960,20 1440,65 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="section-header">
+            <span class="section-label" data-i18n="contact.label">Kontakt</span>
+            <h2 data-i18n="contact.title">Lass uns sprechen</h2>
+            <p class="section-desc" data-i18n="contact.desc">Fragen, Feedback oder einfach Hallo sagen — wir freuen uns auf deine Nachricht.</p>
+          </div>
+          <a href="mailto:info@joyoqa.com" class="contact-email">info@joyoqa.com</a>
+        </div>
+      </div>
+      <div class="section-wave section-wave--charcoal" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,65 C360,25 720,95 1080,58 C1260,40 1380,42 1440,62 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">joyoqa</span>
+        <p class="footer-tagline" data-i18n="footer.tagline">Software with care</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+        <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year"></span> joyoqa</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Dev / preview only
+font-comparison.html
+assets/fonts-compare/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
