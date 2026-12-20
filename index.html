@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="joyoqa – Development Studio für feel-good Apps. Simple. Human. Purposeful.">
+  <meta name="description" content="joyoqa – unabhängiges Development Studio für digitale Kontemplation, kuratierte Katalog-Apps und interaktive Miniaturen.">
   <title>joyoqa – Development Studio</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
-<body>
+<body class="home-page">
   <header class="site-header">
     <nav class="nav container">
       <a href="#" class="logo" aria-label="joyoqa">
@@ -18,19 +18,20 @@
         </svg>
         <span class="logo-text">joyoqa</span>
       </a>
-      <div class="nav-right">
+      <div class="nav-right" id="main-navigation">
         <ul class="nav-links">
           <li><a href="#about" data-i18n="nav.about">Über uns</a></li>
           <li><a href="#apps" data-i18n="nav.apps">Apps</a></li>
+          <li><a href="#miniatures" data-i18n="nav.miniatures">Miniaturen</a></li>
           <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophie</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
         </ul>
-        <div class="lang-switch" role="group" aria-label="Sprache wählen">
+        <div class="lang-switch" role="group" aria-label="Sprache wählen" data-i18n-aria="lang.label">
           <button type="button" class="lang-btn active" data-lang="de" aria-pressed="true">DE</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
       </div>
-      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-controls="main-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </nav>
@@ -54,7 +55,7 @@
           </p>
         </div>
         <p class="hero-tagline" data-i18n="hero.tagline">simple. human. purposeful.</p>
-        <p class="hero-claim" data-i18n="hero.claim">Software with care — feel-good Apps für alle.</p>
+        <p class="hero-claim" data-i18n="hero.claim">Apps zum Innehalten, Entdecken und Staunen.</p>
         <a href="#apps" class="btn btn-primary" data-i18n="hero.cta">Unsere Apps entdecken</a>
       </div>
       <div class="section-wave section-wave--cream-dark" aria-hidden="true">
@@ -68,15 +69,11 @@
       <div class="container">
         <div class="section-header">
           <span class="section-label" data-i18n="about.label">Über uns</span>
-          <h2 data-i18n="about.title">Ein Studio für Apps, die gut tun</h2>
+          <h2 data-i18n="about.title">Technologie, die Raum lässt.</h2>
         </div>
         <div class="about-grid">
-          <p class="about-lead" data-i18n="about.lead">
-            joyoqa ist unser übergeordnetes Development Studio — die Heimat für Apps, die Menschen im Alltag unterstützen, ohne zu überfordern.
-          </p>
-          <p data-i18n="about.text">
-            Wir entwickeln digitale Begleiter mit Herz: warm im Design, einfach in der Nutzung und für alle gedacht. Jede App bekommt ihre eigene Persönlichkeit und Farbe — verbunden durch unsere gemeinsame Philosophie.
-          </p>
+          <p class="about-lead" data-i18n="about.lead">joyoqa ist ein unabhängiges Development Studio für digitale Begleiter, die den Alltag bereichern, ohne mehr Aufmerksamkeit zu beanspruchen als nötig.</p>
+          <p data-i18n="about.text">Wir entwickeln Apps für kleine, bewusste Momente: um etwas Neues zu entdecken, einen Gedanken mitzunehmen oder einfach zur Ruhe zu kommen. Dabei geht es nicht darum, möglichst lange auf einen Bildschirm zu schauen – sondern die Welt danach vielleicht ein wenig anders zu sehen.</p>
         </div>
       </div>
       <div class="section-wave section-wave--cream" aria-hidden="true">
@@ -88,40 +85,78 @@
 
     <section id="apps" class="section apps">
       <div class="container">
-        <div class="section-header">
-          <span class="section-label" data-i18n="apps.label">Apps</span>
-          <h2 data-i18n="apps.title">Kleine Apps. Große Wirkung.</h2>
-          <p class="section-desc" data-i18n="apps.desc">Unsere Apps lösen keine großen Probleme. Sie helfen dabei, die kleinen Momente im Alltag bewusster wahrzunehmen – mit Klarheit, Freundlichkeit und einem reduzierten Design.</p>
+        <div class="section-header catalog-header">
+          <h2 data-i18n="catalog.title">Digitale Kontemplation</h2>
+          <p data-i18n="catalog.intro" class="section-desc">Was wäre, wenn eine App nicht ständig etwas von uns wollte? Unsere kuratierten Kataloge laden dazu ein, sich bewusst Zeit für Sprache, Natur und grundlegende Fragen des Lebens zu nehmen. Ein Fundstück genügt – jeden Tag oder einfach dann, wenn du möchtest.</p>
+          <p data-i18n="catalog.status" class="collection-status">Vier Katalog-Apps in Entwicklung · Deutsch und Englisch</p>
         </div>
-        <div class="apps-grid">
-          <article class="app-card" data-app="hold-my-hand">
-            <div class="app-card-accent"></div>
-            <div class="app-card-body">
-              <span class="app-status" data-i18n="apps.coming">In Entwicklung</span>
-              <h3>hold my hand</h3>
-              <p class="app-tagline" data-i18n="apps.hmh.tagline">Verbundenheit sichtbar machen.</p>
-              <p data-i18n="apps.hmh.desc">Ein warmer Begleiter für Momente, in denen Nähe zählt. Gemeinsam entsteht eine digitale Kette, die zeigt: Niemand ist allein.</p>
+        <div class="catalog-grid">
+          <article class="catalog-card" data-app="beyond-words">
+            <img class="catalog-icon" src="assets/contemplation/beyond-words.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
+            <div class="catalog-card-body">
+              <h3 lang="en">Beyond Words</h3>
+              <p data-i18n="catalog.beyond-words.tagline" class="app-tagline">Wörter, die Welten öffnen.</p>
+              <p data-i18n="catalog.beyond-words.desc">Eine kuratierte Sammlung besonderer Wörter aus verschiedenen Sprachen und Kulturen. Entdecke Begriffe für Gefühle, Augenblicke und Erfahrungen, die sich nicht ohne Weiteres übersetzen lassen.</p>
             </div>
           </article>
-          <article class="app-card" data-app="one-good-thing">
-            <div class="app-card-accent"></div>
-            <div class="app-card-body">
-              <span class="app-status" data-i18n="apps.coming">In Entwicklung</span>
-              <h3>one good thing</h3>
-              <p class="app-tagline" data-i18n="apps.ogt.tagline">Ein guter Gedanke am Tag genügt.</p>
-              <p data-i18n="apps.ogt.desc">Halte jeden Tag genau eine gute Sache fest. Ein kleines Ritual, das den Blick auf das Positive lenkt.</p>
+          <article class="catalog-card" data-app="ordinary-wonders">
+            <img class="catalog-icon" src="assets/contemplation/ordinary-wonders.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
+            <div class="catalog-card-body">
+              <h3 lang="en">Ordinary Wonders</h3>
+              <p data-i18n="catalog.ordinary-wonders.tagline" class="app-tagline">Das Wunder im Alltäglichen.</p>
+              <p data-i18n="catalog.ordinary-wonders.desc">Warum schillert eine Seifenblase? Wie entsteht Raureif? Entdecke faszinierende Phänomene der Natur und erfahre, was hinter ihnen steckt.</p>
             </div>
           </article>
-          <article class="app-card app-card--placeholder" data-app="more">
-            <div class="app-card-accent"></div>
-            <div class="app-card-body">
-              <h3 data-i18n="apps.more.title">Weitere Projekte</h3>
-              <p data-i18n="apps.more.lead">Neue Ideen entstehen laufend.</p>
-              <p class="app-more-intro" data-i18n="apps.more.intro">Immer mit derselben Frage:</p>
-              <p class="app-more-question" data-i18n="apps.more.question">Kann diese App das Leben eines Menschen ein kleines bisschen besser machen?</p>
+          <article class="catalog-card" data-app="questions-worth-keeping">
+            <img class="catalog-icon" src="assets/contemplation/questions-worth-keeping.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
+            <div class="catalog-card-body">
+              <h3 lang="en">Questions Worth Keeping</h3>
+              <p data-i18n="catalog.questions-worth-keeping.tagline" class="app-tagline">Fragen, die bleiben dürfen.</p>
+              <p data-i18n="catalog.questions-worth-keeping.desc">Eine Sammlung philosophischer Fragen mit behutsamen Begleitgedanken. Keine fertigen Antworten, kein Richtig oder Falsch – nur Raum zum eigenen Nachdenken.</p>
+            </div>
+          </article>
+          <article class="catalog-card" data-app="natures-designs">
+            <img class="catalog-icon" src="assets/contemplation/natures-designs.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
+            <div class="catalog-card-body">
+              <h3 lang="en">Nature’s Designs</h3>
+              <p data-i18n="catalog.natures-designs.tagline" class="app-tagline">Die verborgene Ordnung der Natur.</p>
+              <p data-i18n="catalog.natures-designs.desc">Entdecke Formen, Muster und Strukturen. Ein interaktiver Übergang zwischen Naturdarstellung und Zeichnung macht sichtbar, was im Vertrauten leicht übersehen wird.</p>
             </div>
           </article>
         </div>
+      </div>
+      <div class="section-wave section-wave--cream-dark" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,45 C360,95 720,15 1080,50 C1260,70 1380,75 1440,48 L1440,120 L0,120 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="miniatures" class="section miniatures">
+      <div class="container">
+        <div class="miniatures-intro">
+          <div class="section-header">
+            <span data-i18n="miniatures.label" class="section-label">Ein Ausblick</span>
+            <h2 data-i18n="miniatures.title">joyoqa miniatures</h2>
+            <p data-i18n="miniatures.lead" class="miniatures-lead">Ein kleines digitales Erlebnis. Eine einzige Interaktion. Ein Moment nur für dich.</p>
+            <p data-i18n="miniatures.desc" class="section-desc">Unsere interaktiven Miniaturen sind eine neue Form digitaler Kontemplation. Berühre Wasser und sieh, wie sich Wellen ausbreiten. Spiele mit Licht, Klang oder Schwerkraft. Hinterlasse eine Spur in Ton. Es gibt keine Punkte, keine Aufgaben und kein Ziel, das du erreichen musst.</p>
+          </div>
+          <figure class="miniatures-figure">
+            <img src="assets/contemplation/miniatures.webp" width="1400" height="933" alt="Aquarellillustration mit Wasserwellen, einem Pendel und einem Abdruck in Ton." data-i18n-alt="miniatures.alt" loading="lazy" decoding="async">
+            <figcaption data-i18n="miniatures.caption">Illustration zur Idee der Miniaturen – keine App-Screenshots.</figcaption>
+          </figure>
+        </div>
+        <div class="miniature-themes">
+          <div class="miniature-theme"><h3 lang="en">still</h3><p data-i18n="miniatures.still">Ruhe und sanfte Bewegung</p></div>
+          <div class="miniature-theme"><h3 lang="en">wonder</h3><p data-i18n="miniatures.wonder">Licht, Klang und Staunen</p></div>
+          <div class="miniature-theme"><h3 lang="en">together</h3><p data-i18n="miniatures.together">Momente der Verbundenheit</p></div>
+          <div class="miniature-theme"><h3 lang="en">gravity</h3><p data-i18n="miniatures.gravity">Balance und Schwerkraft</p></div>
+          <div class="miniature-theme"><h3 lang="en">ink</h3><p data-i18n="miniatures.ink">Spuren aus Pinsel und Tusche</p></div>
+          <div class="miniature-theme"><h3 lang="en">clay</h3><p data-i18n="miniatures.clay">Berührung und Form</p></div>
+          <div class="miniature-theme"><h3 lang="en">frost</h3><p data-i18n="miniatures.frost">Eis und Kristalle</p></div>
+          <div class="miniature-theme"><h3 lang="en">remember</h3><p data-i18n="miniatures.remember">Erinnerungen und Vergänglichkeit</p></div>
+        </div>
+        <p data-i18n="miniatures.status" class="collection-status miniature-status">Die Miniaturen entstehen derzeit als thematische Sammlungen.</p>
       </div>
       <div class="section-wave section-wave--charcoal" aria-hidden="true">
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
@@ -134,20 +169,20 @@
       <div class="container">
         <div class="philosophy-inner">
           <blockquote class="philosophy-quote">
-            <p data-i18n="philosophy.quote">„Software sollte sich anfühlen, wie ein guter Begleiter – ruhig, hilfreich und immer auf deiner Seite."</p>
+            <p data-i18n="philosophy.quote">„Gute Software beansprucht nicht unsere Aufmerksamkeit. Sie hilft uns, sie bewusst zu richten.“</p>
           </blockquote>
           <div class="philosophy-pillars">
             <div class="pillar">
               <span class="pillar-word" data-i18n="philosophy.simple">simple</span>
-              <p data-i18n="philosophy.simple.desc">Klar, reduziert, ohne Ballast. Jede Funktion hat einen Grund.</p>
+              <p data-i18n="philosophy.simple.desc">Ein klares Bedürfnis, wenige Funktionen, kein unnötiger Ballast.</p>
             </div>
             <div class="pillar">
               <span class="pillar-word" data-i18n="philosophy.human">human</span>
-              <p data-i18n="philosophy.human.desc">Warm, einladend, respektvoll. Technologie im Dienst des Menschen.</p>
+              <p data-i18n="philosophy.human.desc">Warm, einladend und respektvoll. In deinem eigenen Tempo, ohne Leistungsdruck.</p>
             </div>
             <div class="pillar">
               <span class="pillar-word" data-i18n="philosophy.purposeful">purposeful</span>
-              <p data-i18n="philosophy.purposeful.desc">Mit Absicht gebaut — für echte Bedürfnisse im echten Leben.</p>
+              <p data-i18n="philosophy.purposeful.desc">Was zählt, bleibt im Mittelpunkt.</p>
             </div>
           </div>
         </div>

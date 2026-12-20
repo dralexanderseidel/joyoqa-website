@@ -38,7 +38,7 @@ Vor dem Upload zu IONOS alle Punkte abhaken. Ohne die rechtlichen Pflichtangaben
 
 - [ ] Alle Texte auf Deutsch noch einmal Korrektur lesen
 - [ ] Englische Übersetzungen prüfen (Sprachumschalter DE/EN testen)
-- [ ] App-Karten: hold my hand, one good thing, Weitere Projekte — Inhalte final?
+- [ ] Katalog-Apps, bestehende Begleiter und Miniaturen: Entwicklungsstand und Texte vor Veröffentlichung bestätigen.
 - [ ] Philosophie-Zitat final?
 - [ ] Kontakt-Text final?
 
@@ -49,7 +49,7 @@ Vor dem Upload zu IONOS alle Punkte abhaken. Ohne die rechtlichen Pflichtangaben
 ### Lokal testen
 
 - [ ] Seite lokal öffnen: `index.html` oder `npx serve .`
-- [ ] Navigation: Über uns, Apps, Philosophie, Kontakt
+- [ ] Navigation: Über uns, Apps, Miniaturen, Philosophie, Kontakt
 - [ ] Impressum und Datenschutz erreichbar
 - [ ] Sprachumschalter funktioniert, Wahl wird gespeichert
 - [ ] Mobilansicht prüfen (Smartphone oder Browser DevTools)
@@ -61,7 +61,7 @@ Vor dem Upload zu IONOS alle Punkte abhaken. Ohne die rechtlichen Pflichtangaben
 - [ ] `datenschutz.html`
 - [ ] Ordner `css/` (mit `style.css`)
 - [ ] Ordner `js/` (`i18n.js`, `main.js`, `legal.js`)
-- [ ] Ordner `assets/` (`favicon.svg`, `logo-mark.svg`, `fonts/`, ggf. PNG-Dateien)
+- [ ] Ordner `assets/` (`favicon.svg`, `logo-mark.svg`, `fonts/`, `contemplation/` mit fünf WebP-Bildern, ggf. PNG-Dateien)
 
 ---
 

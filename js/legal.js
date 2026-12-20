@@ -1,7 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const savedLang = localStorage.getItem('joyoqa-lang');
+  let savedLang;
+  try { savedLang = localStorage.getItem('joyoqa-lang'); } catch (_) { /* storage unavailable */ }
   const browserLang = navigator.language.startsWith('de') ? 'de' : 'en';
-  const lang = savedLang || browserLang;
+  const lang = ['de','en'].includes(savedLang) ? savedLang : browserLang;
 
   function setLegalLanguage(langCode) {
     window.joyoqaI18n.setLanguage(langCode);
